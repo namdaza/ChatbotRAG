@@ -1,0 +1,20 @@
+{
+  "name": "antirag-monorepo",
+  "version": "1.0.0",
+  "description": "Full-stack RAG (Retrieval-Augmented Generation) System",
+  "scripts": {
+    "dev:frontend": "npm run dev --prefix frontend",
+    "dev:backend": "powershell -Command \"cd backend; uvicorn app.main:app --reload\"",
+    "install:frontend": "npm install --prefix frontend",
+    "install:backend": "powershell -Command \"cd backend; pip install -r requirements.txt\""
+  },
+  "keywords": [
+    "rag",
+    "fastapi",
+    "nextjs",
+    "langchain",
+    "chromadb"
+  ],
+  "author": "",
+  "license": "MIT"
+}
